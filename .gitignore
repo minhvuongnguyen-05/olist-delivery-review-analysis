@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+data/*.csv
+outputs/tables/don_loi_logic.csv
